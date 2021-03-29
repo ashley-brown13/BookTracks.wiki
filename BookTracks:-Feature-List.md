@@ -22,7 +22,15 @@ BookTracks, a Bandcamp clone, is a website for users store and explore playlists
 ## 6. Song player
 * All users can play the songs of the playlists through the Spotify Embedded player.
 
-## 7. Production README
+## 7. Upvote/Downvote
+* All users can see upvote/downvote results for individual playlists
+* Logged in users can upvote or downvote individual playlists
+
+## 8. BONUS: Comments
+* Logged in users can comment on a playlist.
+* Logged in users can edit/delete their comments.
+
+## 9. Production README
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
