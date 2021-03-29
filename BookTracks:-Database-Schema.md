@@ -26,6 +26,8 @@
 | ----------- | ----------- | --------- |
 | id          | integer     | not null, primary key |
 | title       | string(50)  | not null              |
+| upVote      | integer     | not null              |
+| downVote    | integer     | not null              |
 | description | text        | not null              |
 | spotifyLink | text        | not null              |
 | bookId      | integer     | not null, foreign key |
@@ -35,3 +37,17 @@
 
 * userId references Users table
 * bookId references Books table
+
+## **Comments**
+|Column Name  | Data Type   | Details   |
+| ----------- | ----------- | --------- |
+| id          | integer     | not null, primary key |
+| comment     | text        | not null              |
+| playlistId  | integer     | not null, foreign key |
+| userId      | integer     | not null, foreign key |
+| createdAt   | datetime    | not null              |
+| updatedAt   | datetime    | not null              |
+
+* userId references Users table
+* playlistId references Playlists table
+
