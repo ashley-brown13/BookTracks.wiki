@@ -37,6 +37,17 @@
 * userId references Users table
 * bookId references Books table
 
+## **Likes**
+|Column Name  | Data Type   | Details   |
+| ----------- | ----------- | --------- |
+| id          | integer     | not null, primary key |
+| playlistId  | integer     | not null, foreign key |
+| userId      | integer     | not null, foreign key |
+| createdAt   | datetime    | not null              |
+| updatedAt   | datetime    | not null              |
+
+* userId references Users table
+* playlistId references Playlists table
 
 ## **BONUS: Comments**
 |Column Name  | Data Type   | Details   |
