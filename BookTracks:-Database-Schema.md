@@ -38,8 +38,8 @@
 * userId references Users table
 * bookId references Books table
 
-BONUS
-## **Comments**
+
+## **BONUS: Comments**
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
 | id          | integer     | not null, primary key |
