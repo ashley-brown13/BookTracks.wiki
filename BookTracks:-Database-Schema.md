@@ -28,6 +28,7 @@
 | title       | string(50)  | not null              |
 | description | text        | not null              |
 | spotifyLink | text        | not null              |
+| imageURL    | string(256) | not null              |
 | bookId      | integer     | not null, foreign key |
 | userId      | integer     | not null, foreign key |
 | createdAt   | datetime    | not null              |
