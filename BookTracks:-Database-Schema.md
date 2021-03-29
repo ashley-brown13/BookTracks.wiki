@@ -15,6 +15,7 @@
 | id          | integer     | not null, primary key |
 | title       | string(200) | not null, unique      |
 | author      | string(50)  | not null              |
+| googleLink  | string(256) | not null              |
 | imageURL    | string(256) | not null              |
 | createdAt   | datetime    | not null              |
 | updatedAt   | datetime    | not null              |
