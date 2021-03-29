@@ -1,4 +1,4 @@
-![](https://dbdiagram.io/d/6061467cecb54e10c33dae4a)
+![Database Example](https://dbdiagram.io/d/6061467cecb54e10c33dae4a)
 
 ## **Users**
 
