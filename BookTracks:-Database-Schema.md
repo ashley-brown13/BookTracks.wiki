@@ -1,5 +1,3 @@
-![](<iframe width="560" height="315" src='https://dbdiagram.io/embed/6061467cecb54e10c33dae4a'> </iframe>)
-
 ## **Users**
 
 |Column Name  | Data Type   | Details   |
