@@ -38,6 +38,7 @@
 * userId references Users table
 * bookId references Books table
 
+BONUS
 ## **Comments**
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
