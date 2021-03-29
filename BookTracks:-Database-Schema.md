@@ -16,7 +16,6 @@
 | title       | string(200) | not null, unique      |
 | author      | string(50)  | not null              |
 | synopsis    | text        | not null              |
-| genre       | string(30)  | not null              |
 | imageURL    | string(256) | not null              |
 | createdAt   | datetime    | not null              |
 | updatedAt   | datetime    | not null              |
