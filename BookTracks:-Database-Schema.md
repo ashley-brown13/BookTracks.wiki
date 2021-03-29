@@ -25,7 +25,7 @@
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
 | id          | integer     | not null, primary key |
-| title       | string(30)  | not null              |
+| title       | string(50)  | not null              |
 | description | text        | not null              |
 | spotifyLink | text        | not null              |
 | bookId      | integer     | not null, foreign key |
