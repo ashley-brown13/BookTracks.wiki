@@ -1,4 +1,4 @@
-![Database Example](https://dbdiagram.io/d/6061467cecb54e10c33dae4a)
+![](<iframe width="560" height="315" src='https://dbdiagram.io/embed/6061467cecb54e10c33dae4a'> </iframe>)
 
 ## **Users**
 
