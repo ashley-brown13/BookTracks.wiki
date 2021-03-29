@@ -1,3 +1,5 @@
+![](https://dbdiagram.io/d/6061467cecb54e10c33dae4a)
+
 ## **Users**
 
 |Column Name  | Data Type   | Details   |
