@@ -26,8 +26,7 @@
 | ----------- | ----------- | --------- |
 | id          | integer     | not null, primary key |
 | title       | string(50)  | not null              |
-| upVote      | integer     | not null              |
-| downVote    | integer     | not null              |
+| likes       | integer     | not null              |
 | description | text        | not null              |
 | spotifyLink | text        | not null              |
 | bookId      | integer     | not null, foreign key |
