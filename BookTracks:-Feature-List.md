@@ -26,11 +26,7 @@ BookTracks, a Bandcamp clone, is a website for users store and explore playlists
 * All users can see like results for individual playlists
 * Logged in users can like individual playlists
 
-## 8. BONUS: Comments
-* Logged in users can comment on a playlist.
-* Logged in users can edit/delete their comments.
-
-## 9. Production README
+## 8. Production README
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
