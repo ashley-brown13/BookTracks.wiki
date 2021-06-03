@@ -47,17 +47,3 @@
 
 * userId references Users table
 * playlistId references Playlists table
-
-## **BONUS: Comments**
-|Column Name  | Data Type   | Details   |
-| ----------- | ----------- | --------- |
-| id          | integer     | not null, primary key |
-| comment     | text        | not null              |
-| playlistId  | integer     | not null, foreign key |
-| userId      | integer     | not null, foreign key |
-| createdAt   | datetime    | not null              |
-| updatedAt   | datetime    | not null              |
-
-* userId references Users table
-* playlistId references Playlists table
-
